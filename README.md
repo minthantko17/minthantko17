@@ -39,4 +39,11 @@ I enjoy understanding how software systems work, breaking down problems, and tra
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/minthantko) · [Email](mailto:minthantko101@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/minthantko">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:minthantko101@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+</p>
