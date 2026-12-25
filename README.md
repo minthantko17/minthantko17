@@ -27,7 +27,7 @@ I enjoy understanding how software systems work, breaking down problems, and tra
 
 ## Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=minthantko17&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=minthantko17&layout=compact&theme=github_light&hide_border=false)
 
 ## Selected Projects
 
