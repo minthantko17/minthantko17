@@ -1,4 +1,4 @@
-# Min Thant Ko
+# Min Thant Ko (MT)
 
 Final-year Software Engineering student at Chiang Mai University  
 Expected graduation: March 2027
@@ -22,8 +22,12 @@ I enjoy understanding how software systems work, breaking down problems, and tra
 - **Frameworks:** Spring Boot, NestJS
 - **Databases:** MySQL, PostgreSQL
 - **DevOps & Cloud:** Docker, AWS EC2
-- **Testing:** JUnit, Playwright, Jest, TSL
+- **Testing:** JUnit, Playwright, Jest, TSL (Test Specification Language) 
 - **Others:** Git, GitHub, ApiDog, Figma
+
+## Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=minthantko17&layout=compact&theme=github_dark&hide_border=true)
 
 ## Selected Projects
 
